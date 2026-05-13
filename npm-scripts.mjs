@@ -17,7 +17,7 @@ const WORKER_RELEASE_BIN = IS_WINDOWS
 	: 'mediasoup-worker';
 const WORKER_RELEASE_BIN_PATH = `${WORKER_RELEASE_DIR}/${WORKER_RELEASE_BIN}`;
 const WORKER_PREBUILD_DIR = 'worker/prebuild';
-const GH_OWNER = 'versatica';
+const GH_OWNER = 'CloudbreakUS';
 const GH_REPO = 'mediasoup';
 
 // Paths for ESLint to check.
