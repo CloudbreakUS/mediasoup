@@ -8,7 +8,7 @@ import * as tar from 'tar';
 import pkg from './package.json' with { type: 'json' };
 
 const IS_WINDOWS = os.platform() === 'win32';
-const MAYOR_VERSION = pkg.version.split('.')[0];
+// const MAYOR_VERSION = pkg.version.split('.')[0];
 const PYTHON = getPython();
 const PIP_INVOKE_DIR = path.resolve('worker/pip_invoke');
 const WORKER_RELEASE_DIR = 'worker/out/Release';
@@ -542,8 +542,8 @@ async function release() {
 	await checkRelease();
 	executeCmd(`git commit -am '${pkg.version}'`);
 	executeCmd(`git tag -a ${pkg.version} -m '${pkg.version}'`);
-	executeCmd(`git push origin v${MAYOR_VERSION}`);
-	executeCmd(`git push origin '${pkg.version}'`);
+	// executeCmd(`git push origin v${MAYOR_VERSION}`);
+	// executeCmd(`git push origin '${pkg.version}'`);
 
 	logInfo('creating release in GitHub');
 
@@ -556,7 +556,7 @@ async function release() {
 		draft: false,
 	});
 
-	executeInteractiveCmd('npm publish');
+	executeInteractiveCmd('npm publish --tag beta');
 }
 
 function ensureDir(dir) {
