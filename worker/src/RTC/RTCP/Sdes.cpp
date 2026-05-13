@@ -192,11 +192,9 @@ namespace RTC
 				MS_WARN_TAG(
 				  rtcp,
 				  "invalid SDES chunk (missing additional null octets [needed:%" PRIu16 ", found:%" PRIu16
-				  "]), discarded",
+				  "])",
 				  neededAdditionalNullOctets,
 				  foundAdditionalNullOctets);
-
-				return nullptr;
 			}
 
 			return chunk.release();
