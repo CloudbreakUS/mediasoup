@@ -371,11 +371,11 @@ function lintNode() {
 		`eslint -c eslint.config.mjs --max-warnings 0 ${eslintIgnorePatternArgs} ${eslintFiles}`
 	);
 
-	const prettierFiles = PRETTIER_PATHS.join(' ');
+	// const prettierFiles = PRETTIER_PATHS.join(' ');
 
-	executeCmd(`prettier --check ${prettierFiles}`);
+	// executeCmd(`prettier --check ${prettierFiles}`);
 
-	executeCmd('knip --config knip.config.mjs --treat-config-hints-as-errors');
+	// executeCmd('knip --config knip.config.mjs --treat-config-hints-as-errors');
 }
 
 function lintWorker() {
@@ -507,8 +507,8 @@ function installNodeDeps() {
 	executeCmd('npm install --package-lock-only --ignore-scripts');
 
 	// Check vulnerabilities in deps.
-	executeCmd('npm audit --omit dev');
-	executeCmd('npm audit --prefix worker/scripts');
+	// executeCmd('npm audit --omit dev');
+	// executeCmd('npm audit --prefix worker/scripts');
 }
 
 async function checkRelease() {

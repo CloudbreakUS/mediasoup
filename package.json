@@ -11,8 +11,11 @@
 	"homepage": "https://mediasoup.org",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/versatica/mediasoup.git"
+		"url": "git+https://github.com/CloudbreakUS/mediasoup.git"
 	},
+	"publishConfig": {
+    "registry": "https://npm.pkg.github.com/@cloudbreakus"
+  },
 	"funding": {
 		"type": "opencollective",
 		"url": "https://opencollective.com/mediasoup"
