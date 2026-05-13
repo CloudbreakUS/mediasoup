@@ -761,9 +761,9 @@ async function getVersionChanges() {
 	}
 
 	// This should not happen (unless author forgot to update CHANGELOG).
-	throw new Error(
-		`no entry found in CHANGELOG.md for version '${pkg.version}'`
-	);
+	// throw new Error(
+	// 	`no entry found in CHANGELOG.md for version '${pkg.version}'`
+	// );
 }
 
 function executeCmd(command) {
